@@ -1,0 +1,7 @@
+<mvc:View controllerName="cfdeployproject.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <Input id="t1" placeholder="enter name"></Input>
+    </Page>
+</mvc:View>
